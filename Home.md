@@ -15,7 +15,8 @@ As the buffers display full hyperlink paths, I sometimes scroll them left using 
 
 `C-u 15 M-x scroll-left`    
 
-If you have installed `Ido`or `Helm`, running the below commands can be achieved by entering `M-x` followed by a few distinctive letters, as for example `M-x mmad` to reach `M-x-metal-mercury-all-decls`. 
+If you have installed `Ido`or `Helm`, running the below commands can be achieved by entering `M-x` followed by a few distinctive letters, as for example `M-x mmad` to reach `M-x-metal-mercury-all-decls`.  
+As development goes on, new declarations will be automatically added to existing grep buffers by striking `g' within them.
 
 ## 3. Use cases of the `metal-mercury grep` commands   
 
