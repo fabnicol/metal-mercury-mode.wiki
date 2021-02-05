@@ -14,7 +14,9 @@ As the buffers display full hyperlink paths, I sometimes scroll them left using 
 
 ### `M-x-metal-mercury-mode-all-decls` 
 
-Lists all declarations in a renamed `*grep*` buffer in top-down order. 
+Lists all declarations in a renamed `*metal-mercury-declarations*` buffer in top-down order. 
+
+![The *metal-mercury-types* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-8.png)
 
 ### `M-x-metal-mercury-mode-types`   
 
@@ -51,7 +53,7 @@ Lists all typeclass instances in a renamed `*metal-mercury-instances*` buffer in
 
 Lists all pragmas in a renamed `*grep*` buffer in top-down order.  
 
-
+![The *metal-mercury-types* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-7.png)
 
 
 
