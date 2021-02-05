@@ -16,29 +16,40 @@ As the buffers display full hyperlink paths, I sometimes scroll them left using 
 
 Lists all declarations in a renamed `*grep*` buffer in top-down order. 
 
-### `M-x-metal-mercury-mode-types` 
+### `M-x-metal-mercury-mode-types`   
 
-Lists all types in a renamed `*grep*` buffer in top-down order. 
+Lists all types in a renamed `*metal-mercury-types*` buffer in top-down order. 
 
-### `M-x-metal-mercury-mode-typeclasses` 
+![The *metal-mercury-types* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-2.png)
 
-Lists all typeclasses in a renamed `*grep*` buffer in top-down order. 
+### `M-x-metal-mercury-mode-typeclasses`    
 
-### `M-x-metal-mercury-mode-funcs` 
+Lists all typeclasses in a renamed `*metal-mercury-typeclasses*` buffer in top-down order.   
 
-Lists all functions in a renamed `*grep*` buffer in top-down order. 
+![The *metal-mercury-funcs* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-6.png)   
 
-### `M-x-metal-mercury-mode-preds` 
+### `M-x-metal-mercury-mode-funcs`   
 
-Lists all predicates in a renamed `*grep*` buffer in top-down order. 
+Lists all functions in a renamed `*metal-mercury-funcs*` buffer in top-down order.   
 
-### `M-x-metal-mercury-mode-instances` 
+![The *metal-mercury-funcs* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-3.png)   
 
-Lists all typeclass instances in a renamed `*grep*` buffer in top-down order. 
+### `M-x-metal-mercury-mode-preds`   
 
-### `M-x-metal-mercury-mode-pragmas` 
+Lists all predicates in a renamed `*metal-mercury-preds*` buffer in top-down order.  
+The example in the following screenshot below shows a case of predicate overloading adequately caught by `grep`.
 
-Lists all pragmas in a renamed `*grep*` buffer in top-down order. 
+![The *metal-mercury-preds* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-4.png)    
+
+### `M-x-metal-mercury-mode-instances`   
+
+Lists all typeclass instances in a renamed `*metal-mercury-instances*` buffer in top-down order. 
+
+![The *metal-mercury-preds* buffer](https://github.com/fabnicol/metal-mercury-mode/blob/main/pics/wiki2-5.png)  
+
+### `M-x-metal-mercury-mode-pragmas`   
+
+Lists all pragmas in a renamed `*grep*` buffer in top-down order.  
 
 
 
