@@ -8,8 +8,8 @@ I have added a pack of 7 customized commands to facilitate code navigation to an
 Once in a buffer, use:   
 
  `C-p / C-n`  to go up and down the buffer list of declarations (C is for the Ctrl control key).    
- `C-o`  to jump to the declaration while remaining in it without visiting the file.    
- `RET`  to move from the buffer list to the file declaration.
+ `C-o`  to jump back from the declaration in the grep buffer to the original location, the cursor remaining in the grep buffer.    
+ `RET`  to jump back from the grep buffer original location, moving the cursor out from the grep buffer.
 
 As the buffers display full hyperlink paths, I sometimes scroll them left using (M is for the Alt key): 
 
